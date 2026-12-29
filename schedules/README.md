@@ -1,8 +1,7 @@
-# Schedule examples
+# Manual practice prompts
 
-These [two templates](templates.json) are data for discussion. They have no trigger, command, service or destination. Editing the file starts nothing.
+The [six examples](templates.json) cover the lead, domain lead, follower, reviewer, backup and heartbeat check. Read them as discussion prompts. They have no trigger, destination, command or service.
 
-- **Queue review** checks for an unclaimed task within scope. Skip an active claim.
-- **Outcome review** checks for missing evidence or an unresolved dependency. Record what is missing before any reassignment.
+Simulate a missed heartbeat by covering the [lead state](../state/current-lead.json). The expected response is to verify the missing evidence and keep the backup on standby. Restore the state and check the final receipt before considering another assignment.
 
-Pick a cadence and time zone privately. Before configuring any separate scheduler, agree on authority, cost limits, duplicate handling and a stop procedure. Test with fictional inputs first.
+Choose timing privately. Any live scheduler requires separate authorization, duplicate handling, cost checks and a stop procedure. These data files cannot start one.

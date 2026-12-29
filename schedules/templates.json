@@ -1,12 +1,42 @@
 [
   {
-    "purpose": "queue-review",
+    "role": "lead",
+    "prompt": "Read the current lead state and queue. If the outcome is already claimed or accepted, skip it. Otherwise state one acceptance test and ask the domain lead to check scope. Return the decision and dependency.",
     "enabled": false,
     "cadence": "<CHOOSE_CADENCE>",
     "time_zone": "<CHOOSE_TIME_ZONE>"
   },
   {
-    "purpose": "outcome-review",
+    "role": "domain-lead",
+    "prompt": "Restrict the task to the sample project. Compare its permitted inputs with the proposed work. Choose one follower for a free claim or return the missing dependency. Route the result to a separate reviewer.",
+    "enabled": false,
+    "cadence": "<CHOOSE_CADENCE>",
+    "time_zone": "<CHOOSE_TIME_ZONE>"
+  },
+  {
+    "role": "follower",
+    "prompt": "Check the assignment and claim before starting. Count only the supplied list entries, show the arithmetic and return the result. If blocked, identify the missing input and release the claim. Request the next eligible item after handback.",
+    "enabled": false,
+    "cadence": "<CHOOSE_CADENCE>",
+    "time_zone": "<CHOOSE_TIME_ZONE>"
+  },
+  {
+    "role": "reviewer",
+    "prompt": "Recount the original list without reading the proposed count first. Compare the result, evidence and task name. Return accept or hold with a reason. Reject a result of four for the supplied list.",
+    "enabled": false,
+    "cadence": "<CHOOSE_CADENCE>",
+    "time_zone": "<CHOOSE_TIME_ZONE>"
+  },
+  {
+    "role": "backup",
+    "prompt": "Compare the lead state with the latest receipt. On a missed heartbeat, mark the state uncertain and request verification. Keep the backup on standby until the owner confirms a handoff and the prior lead has stopped.",
+    "enabled": false,
+    "cadence": "<CHOOSE_CADENCE>",
+    "time_zone": "<CHOOSE_TIME_ZONE>"
+  },
+  {
+    "role": "heartbeat",
+    "prompt": "Compare the current lead and last recorded progress. If evidence is missing, mark it unknown and ask for verification. Do not dispatch work or change the lead.",
     "enabled": false,
     "cadence": "<CHOOSE_CADENCE>",
     "time_zone": "<CHOOSE_TIME_ZONE>"

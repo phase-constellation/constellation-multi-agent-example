@@ -1,0 +1,7 @@
+{
+  "fictional": true,
+  "task": "count-shapes",
+  "from_role": "domain-lead",
+  "to_role": "follower",
+  "instruction": "Count the entries in the sample list and show the arithmetic."
+}

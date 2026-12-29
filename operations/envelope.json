@@ -1,0 +1,11 @@
+{
+  "fictional": true,
+  "project": "practice",
+  "task": "count-shapes",
+  "revision": 1,
+  "generation": 1,
+  "kind": "offer",
+  "sender": "domain-lead",
+  "recipient": "counter",
+  "scope": "local list only"
+}

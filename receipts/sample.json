@@ -1,0 +1,9 @@
+{
+  "fictional": true,
+  "task": "count-shapes",
+  "reviewer": "reviewer",
+  "decision": "accept",
+  "result": 3,
+  "evidence": "projects/sample/review.json",
+  "next": "skip-repeat"
+}

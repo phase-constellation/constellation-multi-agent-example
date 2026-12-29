@@ -1,0 +1,9 @@
+{
+  "fictional": true,
+  "lead": "lead",
+  "backup": "backup",
+  "backup_state": "standby",
+  "heartbeat": "simulated",
+  "automatic_takeover": false,
+  "dispatch_enabled": false
+}

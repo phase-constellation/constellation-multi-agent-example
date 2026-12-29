@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "project": "practice",
+  "task": "count-shapes",
+  "revision": 1,
+  "audience": "practice roles only",
+  "input": [
+    "circle",
+    "square",
+    "triangle"
+  ],
+  "acceptance": "Independently count every entry once.",
+  "spending_allowed": false,
+  "dispatch_enabled": false
+}

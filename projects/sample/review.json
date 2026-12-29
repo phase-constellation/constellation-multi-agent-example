@@ -1,0 +1,8 @@
+{
+  "fictional": true,
+  "task": "count-shapes",
+  "worker_result": 3,
+  "evidence": "One circle, one square and one triangle.",
+  "independent_count": 3,
+  "decision": "accept"
+}

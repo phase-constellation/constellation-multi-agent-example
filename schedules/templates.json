@@ -1,0 +1,14 @@
+[
+  {
+    "purpose": "queue-review",
+    "enabled": false,
+    "cadence": "<CHOOSE_CADENCE>",
+    "time_zone": "<CHOOSE_TIME_ZONE>"
+  },
+  {
+    "purpose": "outcome-review",
+    "enabled": false,
+    "cadence": "<CHOOSE_CADENCE>",
+    "time_zone": "<CHOOSE_TIME_ZONE>"
+  }
+]

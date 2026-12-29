@@ -1,0 +1,11 @@
+{
+  "fictional": true,
+  "task": "count-shapes",
+  "scope": "Use only the list below.",
+  "shapes": [
+    "circle",
+    "square",
+    "triangle"
+  ],
+  "acceptance": "Count each list entry once and show the count."
+}
